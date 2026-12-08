@@ -66,7 +66,8 @@
 --
 -- API: check(popup), uninstall()
 
-local DLL_NAME = 'dfhooks_stockhook.dll'
+local DLL_NAME = dfhack.getOSType() == 'linux' and 'dfhooks_stockhook.so'
+    or 'dfhooks_stockhook.dll'
 local TARGETS_NAME = 'stockhook_targets.txt'
 
 -- ---- THE HOOK VERSION ----
